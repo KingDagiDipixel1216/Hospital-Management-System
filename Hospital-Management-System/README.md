@@ -109,11 +109,11 @@ HospitalManagementSystem/
 - Appointments
 ---
 ## 👨‍💻 Author
-``
-**Your Name**
-- GitHub: [@kmoaz70-byte](https://github.com/kmoaz70-byte)
-- LinkedIn: [Syed Muaaz](https://linkedin.com/in/syedmuaaz)
-- Email: kmoaz70@gmail.com
+**Dagm Wegayehu**
+
+- GitHub: [@KingDagiDipixel1216](https://github.com)
+- Email: dagidi587@gmail.com
+
 ```
 ---
 
